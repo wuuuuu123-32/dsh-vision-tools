@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300">
+  <rect width="640" height="300" fill="#ffffff"/>
+
+  <!-- 左：原始小图（扫描件局部），内容离边 32 单位 -->
+  <g>
+    <rect x="32" y="52" width="248" height="196" rx="4" fill="#f7f9fc" stroke="#c9d4e2" stroke-width="1.5"/>
+    <g stroke="#1b1b1b" stroke-width="2" stroke-linecap="square" fill="none">
+      <path d="M56 92h64v40h56"/>
+      <path d="M56 152h40v44h96"/>
+      <path d="M176 132h64"/>
+      <path d="M96 196h144"/>
+    </g>
+    <g fill="#ffffff" stroke="#1b1b1b" stroke-width="2" stroke-linejoin="round">
+      <path d="M176 118h28a20 20 0 0 1 0 28h-28z"/>
+      <path d="M176 158h28a20 20 0 0 1 0 28h-28z"/>
+    </g>
+    <circle cx="226" cy="132" r="3.4" fill="#ffffff" stroke="#1b1b1b" stroke-width="2"/>
+    <circle cx="226" cy="172" r="3.4" fill="#ffffff" stroke="#1b1b1b" stroke-width="2"/>
+    <!-- 文件名占位：三条短横，代表「这是某个文件」，不用文字 -->
+    <g stroke="#a8b4c2" stroke-width="2.4" stroke-linecap="round">
+      <path d="M132 232h40M180 232h24"/>
+    </g>
+  </g>
+
+  <!-- 箭头 -->
+  <g stroke="#247bbf" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M296 150h40"/>
+    <path d="M328 142l9 8-9 8"/>
+  </g>
+
+  <!-- 右：叠了坐标网格 + 线段高亮的结果 -->
+  <g>
+    <rect x="352" y="52" width="256" height="196" rx="4" fill="#ffffff" stroke="#247bbf" stroke-width="1.8"/>
+
+    <g stroke="#dfe8f3" stroke-width="1">
+      <path d="M384 52v196M416 52v196M448 52v196M480 52v196M512 52v196M544 52v196M576 52v196"/>
+      <path d="M352 84h256M352 116h256M352 148h256M352 180h256M352 212h256"/>
+    </g>
+
+    <g stroke="#e0621f" stroke-width="2.6" stroke-linecap="square" fill="none">
+      <path d="M376 84h56v36h48"/>
+      <path d="M376 140h32v44h88"/>
+      <path d="M496 124h64"/>
+      <path d="M416 184h128"/>
+    </g>
+
+    <!-- 刻度小三角：标记网格原点 -->
+    <path d="M352 52l14 0 0 14z" fill="#247bbf" opacity="0.85"/>
+  </g>
+</svg>

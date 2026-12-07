@@ -1,0 +1,75 @@
+{
+  "name": "dsh-vision-tools",
+  "version": "1.0.0",
+  "description": "像素级读图工具（裁剪/网格/线段扫描/取色/像素差/矢量化），纯本地 Python 后端，不依赖识图开关、不消耗模型 token。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "harness",
+    "cordis",
+    "plugin",
+    "vision",
+    "image",
+    "crop",
+    "ocr-free",
+    "local"
+  ],
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "scripts/pix.py",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dshhub": {
+    "schemaVersion": 1,
+    "displayName": "dsh-vision-tools",
+    "summary": "像素级读图工具：裁剪放大、叠坐标网格、线段扫描、取色、像素差、矢量化。纯本地 Python，不需要识图开关，不消耗 token。",
+    "categories": [
+      "工具",
+      "Host",
+      "效率"
+    ],
+    "surfaces": [
+      "host"
+    ],
+    "capabilities": {
+      "provides": [
+        "vision-tools-local"
+      ]
+    },
+    "compatibility": {
+      "dsh": ">=0.1.0-rc.5",
+      "node": ">=20"
+    },
+    "requirements": {
+      "runtime": "本机 Python 3.9+ 且装有 Pillow 与 numpy（仅本地进程，不联网）"
+    },
+    "permissions": {
+      "filesystem": [
+        "读取用户指定的图片",
+        "向会话工作区 .vision-tools/ 或 out 指定路径写出产物"
+      ]
+    }
+  }
+}

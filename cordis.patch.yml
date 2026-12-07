@@ -1,0 +1,18 @@
+# dsh-vision-tools —— 只挂一个插件，注册 7 个本地读图工具。
+#
+# 与 dsh-vision-router 的「识图」开关完全无关：那个开关管的是
+# 「要不要调用远程视觉模型」，本插件做的是纯本地像素操作。
+#
+# 配置项（都可省略）：
+#   pythonPath   指定解释器（默认自动探测 PATH 里的 python / python3 / py）
+#   outDir       产物目录（默认 <会话工作区>/.vision-tools）
+#   timeoutMs    单次调用超时（默认 300000）
+#   enabled      false = 整体停用本插件（本插件自己的开关）
+- insert:
+    - id: dsh-vision-tools
+      name: dsh-vision-tools
+      # config:
+      #   pythonPath: /usr/bin/python3
+      #   outDir: /tmp/vision-tools
+      #   timeoutMs: 300000
+      #   enabled: true

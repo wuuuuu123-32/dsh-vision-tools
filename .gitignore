@@ -1,0 +1,14 @@
+# 测试产物（每次跑测试都会重新生成）
+_test/out/
+_test/fixture.png
+_test/*.png
+_test/*.svg
+
+# 插件自己写出的中间产物
+.vision-tools/
+
+# 依赖与编辑器
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

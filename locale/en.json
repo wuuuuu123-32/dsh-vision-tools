@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Pixel reading tools",
+    "description": "Local tools for reading images pixel by pixel: crop and enlarge, overlay a coordinate grid, scan for straight lines, sample colours, diff two images, trace an outline. They run the machine's own Python with Pillow and numpy, so they cost no model tokens and keep working even when the vision switch is off.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "像素读图工具",
+    "description": "用本机像素操作读图：裁剪放大、叠坐标网格、直线段扫描、取主色、两图差异、轮廓矢量化。走本机 Python 的 Pillow 与 numpy，不消耗模型 token，关掉「识图」开关也照常可用。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
